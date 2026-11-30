@@ -1,10 +1,11 @@
 <div align="center">
 
-# PIXELS // DIGITAL ENGINEERING & CREATIVE STUDIO
+# PIXELS TECH // DIGITAL ENGINEERING & TECHNOLOGY STUDIO
 **BUILDING WITH PRECISION. DELIVERING WITH CONFIDENCE.**
 
-[ ARCHITECTURE // DIGITAL SYSTEMS // BESPOKE SOFTWARE ENGINEERING ]
-
+```
+[ ARCHITECTURE // DIGITAL SYSTEMS // BESPOKE TECHNOLOGY ENGINEERING ]
+```
 
 <p align="center">
   <a href="mailto:PIXLES.INQUIRY@GMAIL.COM"><code>PIXLES.INQUIRY@GMAIL.COM</code></a> •
@@ -18,7 +19,7 @@
 </div>
 
 ### 📐 Studio Overview
-**PIXELS** is an independent digital software house engineering production-grade software, intuitive digital products, and brand identity systems. We partner with founders, enterprises, and innovators to turn complex specifications into high-performance web platforms and mobile applications.
+**PIXELS TECH** is an independent digital technology house engineering production-grade software, intuitive digital products, and brand identity systems. We partner with founders, enterprises, and innovators to turn complex specifications into high-performance web platforms and mobile applications.
 
 ---
 
@@ -54,5 +55,5 @@ We review new project specifications and technical briefs within 24 hours.
 <br />
 
 <div align="center">
-  <sub>© 2026 PIXELS Digital Engineering & Creative Studio. All Rights Reserved.</sub>
+  <sub>© 2026 PIXELS TECH Digital Engineering & Creative Studio. All Rights Reserved.</sub>
 </div>
